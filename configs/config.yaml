@@ -1,0 +1,31 @@
+server:
+  port: 8080
+  mode: debug  # debug, release, test
+
+database:
+  host: postgres
+  port: 5432
+  user: postgres
+  password: exam2026
+  dbname: exam_db
+  sslmode: disable
+  max_idle_conns: 10
+  max_open_conns: 100
+
+redis:
+  host: redis
+  port: 6379
+  password: ""
+  db: 0
+  pool_size: 100
+
+jwt:
+  secret: your-secret-key-change-in-production
+  expire_hours: 720  # 30 days
+
+oss:
+  provider: tencent  # tencent, aliyun
+  bucket: your-bucket
+  region: ap-guangzhou
+  secret_id: your-secret-id
+  secret_key: your-secret-key
